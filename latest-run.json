@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-28T22:41:51.157Z",
-  "date": "2026-11-28",
+  "startedAt": "2026-11-29T14:30:04.326Z",
+  "date": "2026-11-29",
   "profileName": "HeroAutomation",
   "forceRun": false,
   "totalEnabledAccounts": 3,
@@ -13,7 +13,7 @@
   "accounts": [
     {
       "name": "Account-Amgy",
-      "startedAt": "2026-11-28T22:42:06.330Z",
+      "startedAt": "2026-11-29T14:30:19.992Z",
       "loginVerified": true,
       "runSubmitted": true,
       "successSignalDetected": true,
@@ -28,7 +28,7 @@
         "executed": true,
         "location": "Clan Raid",
         "completionText": "Minion Raid completed!",
-        "completedAt": "2026-11-28T22:43:00.229Z"
+        "completedAt": "2026-11-29T14:31:00.181Z"
       },
       "dungeon": {
         "enabled": true,
@@ -38,20 +38,20 @@
         "observedBefore": "51",
         "verifiedAfter": "51",
         "completionText": "Dungeon completed!",
-        "completedAt": "2026-11-28T22:47:55.794Z"
+        "completedAt": "2026-11-29T14:36:21.076Z"
       },
       "goodwinActionChanges": 0,
       "goodwinQuestChanges": 0,
       "completionReason": "All tasks done",
       "completionSignal": "ALL_TASKS_DONE",
-      "signalDetectedAt": "2026-11-28T22:48:17.036Z",
-      "completedAt": "2026-11-28T22:48:20.647Z",
-      "finishedAt": "2026-11-28T22:48:40.181Z",
-      "runtimeSeconds": 394
+      "signalDetectedAt": "2026-11-29T14:36:41.574Z",
+      "completedAt": "2026-11-29T14:36:45.563Z",
+      "finishedAt": "2026-11-29T14:37:25.892Z",
+      "runtimeSeconds": 426
     },
     {
       "name": "Account-Mjata",
-      "startedAt": "2026-11-28T22:48:40.185Z",
+      "startedAt": "2026-11-29T14:37:25.897Z",
       "loginVerified": true,
       "runSubmitted": true,
       "successSignalDetected": true,
@@ -66,7 +66,7 @@
         "executed": true,
         "location": "Clan Raid",
         "completionText": "Minion Raid completed!",
-        "completedAt": "2026-11-28T22:49:16.884Z"
+        "completedAt": "2026-11-29T14:38:19.232Z"
       },
       "dungeon": {
         "enabled": true,
@@ -76,20 +76,20 @@
         "observedBefore": "51",
         "verifiedAfter": "51",
         "completionText": "Dungeon completed!",
-        "completedAt": "2026-11-28T22:56:02.275Z"
+        "completedAt": "2026-11-29T14:43:42.711Z"
       },
       "goodwinActionChanges": 0,
       "goodwinQuestChanges": 0,
       "completionReason": "All tasks done",
       "completionSignal": "ALL_TASKS_DONE",
-      "signalDetectedAt": "2026-11-28T22:56:18.303Z",
-      "completedAt": "2026-11-28T22:56:23.375Z",
-      "finishedAt": "2026-11-28T22:56:29.567Z",
-      "runtimeSeconds": 469
+      "signalDetectedAt": "2026-11-29T14:44:00.306Z",
+      "completedAt": "2026-11-29T14:44:04.969Z",
+      "finishedAt": "2026-11-29T14:44:13.994Z",
+      "runtimeSeconds": 408
     },
     {
       "name": "Account-Joe",
-      "startedAt": "2026-11-28T22:56:29.569Z",
+      "startedAt": "2026-11-29T14:44:13.996Z",
       "loginVerified": true,
       "runSubmitted": true,
       "successSignalDetected": true,
@@ -104,7 +104,7 @@
         "executed": true,
         "location": "Clan Raid",
         "completionText": "Minion Raid completed!",
-        "completedAt": "2026-11-28T22:56:52.648Z"
+        "completedAt": "2026-11-29T14:45:21.698Z"
       },
       "dungeon": {
         "enabled": true,
@@ -114,17 +114,17 @@
         "observedBefore": "51",
         "verifiedAfter": "51",
         "completionText": "Dungeon completed!",
-        "completedAt": "2026-11-28T23:00:09.177Z"
+        "completedAt": "2026-11-29T14:48:09.152Z"
       },
       "completionReason": "All tasks done",
       "completionSignal": "ALL_TASKS_DONE",
-      "signalDetectedAt": "2026-11-28T23:00:23.006Z",
-      "completedAt": "2026-11-28T23:00:28.139Z",
-      "finishedAt": "2026-11-28T23:00:34.066Z",
-      "runtimeSeconds": 244
+      "signalDetectedAt": "2026-11-29T14:48:14.645Z",
+      "completedAt": "2026-11-29T14:48:17.989Z",
+      "finishedAt": "2026-11-29T14:48:25.891Z",
+      "runtimeSeconds": 252
     }
   ],
-  "finishedAt": "2026-11-28T23:00:34.069Z",
+  "finishedAt": "2026-11-29T14:48:25.903Z",
   "overallResult": "COMPLETED",
-  "runtimeSeconds": 1123
+  "runtimeSeconds": 1102
 }
