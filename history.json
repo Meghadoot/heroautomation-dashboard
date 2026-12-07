@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-07T14:30:07.976Z",
+    "result": "FATAL_ERROR",
+    "completed": 0,
+    "failed": 0
+  },
+  {
     "date": "2026-12-05T14:42:37.869Z",
     "result": "COMPLETED",
     "completed": 3,
@@ -591,12 +597,6 @@
     "date": "2026-09-27T13:41:32.342Z",
     "result": "ALREADY_COMPLETED_TODAY",
     "completed": 0,
-    "failed": 0
-  },
-  {
-    "date": "2026-09-27T01:44:25.989Z",
-    "result": "COMPLETED",
-    "completed": 3,
     "failed": 0
   }
 ]
