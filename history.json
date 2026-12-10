@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-10T20:42:20.724Z",
+    "result": "COMPLETED",
+    "completed": 3,
+    "failed": 0
+  },
+  {
     "date": "2026-12-09T20:39:59.699Z",
     "result": "COMPLETED",
     "completed": 3,
@@ -591,12 +597,6 @@
     "date": "2026-09-28T13:30:04.485Z",
     "result": "ALREADY_COMPLETED_TODAY",
     "completed": 0,
-    "failed": 0
-  },
-  {
-    "date": "2026-09-27T22:41:11.935Z",
-    "result": "COMPLETED",
-    "completed": 3,
     "failed": 0
   }
 ]
